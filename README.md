@@ -40,7 +40,7 @@ A solução compara dois paradigmas distintos de modelagem de tópicos sobre tex
 ├── data/
 │   ├── corpus_nao_rotulado.csv     # Corpus limpo e anonimizado (1.460 comentários únicos)
 │   └── corpus_com_topicos.csv      # Corpus final enriquecido com os tópicos atribuídos pelo BERTopic
-├── figures/
+├── Images/
 │   ├── comparacao_metricas.png     # Gráfico comparativo (TD@10, Coerência Cv e Coesão Intra-Tópico)
 │   ├── distribuicao_topicos.png    # Distribuição volumétrica dos comentários por eixo temático
 │   └── grafico_topicos_6x1.html    # Visualização interativa c-TF-IDF gerada pelo BERTopic
